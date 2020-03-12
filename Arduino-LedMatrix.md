@@ -4,6 +4,6 @@
 ![LedMatrix Front - Teiknað á](https://github.com/EliasHrafn/Vesm2/blob/master/Myndir/LedMatrix%20-%20Front.jpg)  
 ![LedMatrix Back - Teiknað á](https://github.com/EliasHrafn/Vesm2/blob/master/Myndir/LedMatrix%20-%20Back.jpg)  
 ## 3D Teikning  
-![Box](https://github.com/EliasHrafn/Vesm2/blob/master/Myndir/mynd1.PNG)  
+![Box](https://github.com/EliasHrafn/Vesm2/blob/master/Myndir/Mynd1.PNG)  
 ![Box á hlið](https://github.com/EliasHrafn/Vesm2/blob/master/Myndir/mynd2.PNG)  
 LedMatrix - Arduino.stl [Download](https://github.com/EliasHrafn/Vesm2/raw/master/LedMatrix%20-%20Arduino.stl)  
