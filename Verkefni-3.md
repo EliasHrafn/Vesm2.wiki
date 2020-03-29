@@ -14,7 +14,7 @@
 * Með því að snúa við + og -. Ef hann snýst til vinstri þegar hann er + | -, þá fer hann til hægri þegar þú ert með - | +
 * Transistor tekur lítið magn af rafmagni og magnar það upp eða margfaldar það
 * Einfaldlega er munurinn að NPN kveikir á sér þegar það fer rafmagn í gegnum hann en PNP kveikir á sér þegar það er ekkert rafamagn
-2. [linkur á tinkercad](https://www.tinkercad.com/things/6WqW1fSacA0-magnificent-jofo-crift/editel?sharecode=DgaO_rML5Zu63i5A10pkmsmqH8yWDgtIHna4GtkovG8=)
+2. [linkur á tinkercad](https://www.tinkercad.com/things/efEmuLK7NUU)
 3. Fleiri spurningar
 * Til þess að stjórna strauminum eða með öðrum orðum, hraðanum á motorinum
 * Við notum viðnám fyrir transistor, transistorinn er það sem heimilar þer að gera annaðhvort litinn straum eða stórann semsagt að láta Motor snúa hratt eða hægt, diode passar að rafmagn fari í eina átt
