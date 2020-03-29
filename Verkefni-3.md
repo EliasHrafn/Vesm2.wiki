@@ -18,7 +18,7 @@
 3. Fleiri spurningar
 * Til þess að stjórna strauminum eða með öðrum orðum, hraðanum á motorinum
 * Við notum viðnám fyrir transistor, transistorinn er það sem heimilar þer að gera annaðhvort litinn straum eða stórann semsagt að láta Motor snúa hratt eða hægt, diode passar að rafmagn fari í eina átt
-4. [Youtube linkur á verklega verkefnið](https://youtu.be/-Ww_xRniBSY)
+4. [Youtube linkur á verklega verkefnið](https://youtu.be/B5tIz7aVbWk)
 #### 3.3 
 1. Brauðbretti
 * [Tinkercad](
