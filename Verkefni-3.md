@@ -6,7 +6,7 @@
 * 16x2 eða 32 stafir
 * Ég er ekki að sjá afhverju í textanum, það segir bara að það sé hægt að nota 4 data pins í stað 8 og eini gallinn við það er hraðinn sem skiptir ekki máli
 2. [Kóði](https://github.com/gudjon313/vesm_verk3/blob/master/sketch_feb24a.ino)
-3. [Youtube linkur á verklega](https://www.youtube.com/watch?v=6n-EreDPXhg)
+3. [Youtube linkur á verklega](https://youtu.be/OqzZo4d4nr8)
 #### 3.2
 1. Spurningar
 * Flestir DC mótorar eru einfaldir og snúast bara, Stepper Motor eru frekar fyrir nákvæmari hreyfingar og getur því stjórnað hraða og precise positioning
@@ -23,7 +23,7 @@
 1. Brauðbretti
 * [Tinkercad](
 https://www.tinkercad.com/things/bYkFrycyeM6)
-* [Verklega](https://youtu.be/P9S1Es8Ffug)
+* [Verklega](https://youtu.be/eg__LktPhIo)
 2. Spurningar
 * stjórna áttinni á strauminum
 * D er fyrir díóðu
