@@ -21,7 +21,8 @@
 4. [Youtube linkur á verklega verkefnið](https://youtu.be/-Ww_xRniBSY)
 #### 3.3 
 1. Brauðbretti
-* [Tinkercad](https://www.tinkercad.com/things/aSY7GdfWdJn-cool-kasi-rottis/editel?sharecode=qHoEpgCxqnTBYJOoo-ufDy3lgwQpisyrMckD6DU_PSk=)
+* [Tinkercad](
+https://www.tinkercad.com/things/bYkFrycyeM6)
 * [Verklega](https://youtu.be/P9S1Es8Ffug)
 2. Spurningar
 * stjórna áttinni á strauminum
