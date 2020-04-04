@@ -1,5 +1,6 @@
 ### Liður 1
-[]()
+[Fyrra dæmi](https://www.tinkercad.com/things/kgMRGhQj7ye-smooth-rottis)
+[Seinna dæmi](https://www.tinkercad.com/things/hN0eeVSTceU-fantabulous-habbi)
 ### Liður 2
 [Tinkercad](https://www.tinkercad.com/things/hZS9Y2WNf0L-glorious-kieran-jaiks)  
 ### Liður 3
@@ -14,4 +15,4 @@ a) Hvað þýðir talan 8 í Slave kóðanum?
 b) Hvað þýðir að það er engin tala í Master kóðanum?  
 *Ef það er engin tala þá er ekki verið að gefa neitt adress og þá "joinar" hann sem master.*  
 ### Liður 4
-[]()
+[Video af virkni](https://www.youtube.com/watch?v=TbwRia_b1gI)
