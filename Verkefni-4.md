@@ -8,5 +8,10 @@
 2. Hver er munurinn á SDA og SCL?  
 *SDA er Serial Data sem er samskipta línan*  
 *SCL er Serial Clock sem ber signal frá master í slave*  
+3. Í Master kóðanum er línan Wire.begin(); og í Slave kóðanum er sambærileg lína Wire.begin(8);.  
+a) Hvað þýðir talan 8 í Slave kóðanum?  
+*Talan átta er partur af 7 bita slave adress, þannig þetta er bara að segja hvaða address slave-inn er.*  
+b) Hvað þýðir að það er engin tala í Master kóðanum?  
+*Ef það er engin tala þá er ekki verið að gefa neitt adress og þá "joinar" hann sem master.*  
 ### Liður 4
 []()
