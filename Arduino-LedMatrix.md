@@ -10,4 +10,5 @@
 ![Box á hlið](https://github.com/EliasHrafn/Vesm2/blob/master/Myndir/mynd2.PNG)  
 þetta box er hannað þannig að það er opið og er hægt að nálgast allt sem er í því, stýripinni er festur við boxið þannig þetta virkar eins og lítil leikja talva, það er notað skrúfganga til að halda öllu á sýnum stað og fannst mér þetta vera nokkuð góð hugmynd eftir að hava skoðað stýripinna casing sem við fengum.  
 það er síðan búið að sníða boxið eftir þörfum og ég er nokkuð ánægður með það.  
-LedMatrix - Arduino.stl [Download](https://github.com/EliasHrafn/Vesm2/raw/master/LedMatrix%20-%20Arduino.stl)  
+LedMatrix - Arduino.stl [Download](https://github.com/EliasHrafn/Vesm2/raw/master/LedMatrix%20-%20Arduino.stl)
+Kóði - [Hér](https://github.com/EliasHrafn/Vesm2/blob/master/Arduino_verkefni_2/Arduino_verkefni_2.ino)
